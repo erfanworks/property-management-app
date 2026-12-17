@@ -1,6 +1,6 @@
 # Property Management App
 
-**A property management app for landlords and tenants — documents, invoices, and property workflows. Built with Flutter.**
+**A property management app for landlords and tenants. It handles documents, invoices, and property workflows. I built it with Flutter.**
 
 <p>
   <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white" alt="Flutter" />
@@ -11,16 +11,16 @@
 
 ## Overview
 
-A landlord-focused property management application that digitizes rental workflows: managing properties and tenants, generating invoices and documents as PDFs, drafting rich-text notices, and handling document uploads — all from a phone.
+I built this app for landlords who manage rentals from a phone. It moves rental workflows into the app. Landlords manage properties and tenants. They generate invoices and documents as PDFs. They draft rich-text notices. They handle document uploads.
 
 ## Key Features
 
-- **Property & tenant management** — organize properties, units, and tenant records
-- **Invoices & documents** — generate and print/share PDF invoices and agreements
-- **Rich-text notices** — compose formatted notices and documents with an in-app editor
-- **Document uploads** — attach files and photos to properties and tenants
-- **Media galleries** — property photo carousels with cached network images
-- **Secure auth flows** — PIN-based verification and persistent sessions
+- **Property & tenant management** - organize properties, units, and tenant records
+- **Invoices & documents** - generate and print/share PDF invoices and agreements
+- **Rich-text notices** - compose formatted notices and documents with an in-app editor
+- **Document uploads** - attach files and photos to properties and tenants
+- **Media galleries** - property photo carousels with cached network images
+- **Secure auth flows** - PIN-based verification and persistent sessions
 
 ## Tech Stack
 
@@ -60,9 +60,9 @@ Point the app at your backend API base URL in the service layer before running.
 
 ## License
 
-This project is licensed under the MIT License — see [LICENSE](LICENSE) for details.
+This project is licensed under the MIT License - see [LICENSE](LICENSE) for details.
 
 ## Developer
 
-Built by [Md. Erfan Hasnat](https://github.com/erfanworks) — Flutter Developer | iOS & Android Apps | Full-Cycle Product Dev.
+I'm [Md. Erfan Hasnat](https://github.com/erfanworks), a Flutter developer in Dhaka, Bangladesh. I build iOS and Android apps.
 Portfolio: https://shawon-flutter.vercel.app
